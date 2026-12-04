@@ -1,0 +1,36 @@
+# Private robot hardware assets and calibration
+/resources/
+*.urdf
+*.stl
+*.STL
+*.step
+*.STEP
+*.stp
+*.STP
+
+# Training outputs and local demonstration datasets
+/runs/
+/logs/
+/replay_selected_*/
+/runtime/IsaacLab/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.bin
+*.pkl
+*.npz
+*.npy
+*.h5
+*.hdf5
+*.tfevents.*
+*.mp4
+
+# Local Python environments and caches
+.venv/
+.venv-*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
